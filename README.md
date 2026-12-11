@@ -22,7 +22,7 @@ Telegram-бот для розкладу занять
 4. Як запустити у себе
 
 1. Завантажити репозиторій:bash
-git clone https://github.com/[твій-нікнейм]/schedule-telegram-bot.git
+git clone https://github.com/kirakdmitro-cpu/schedule-telegram-bot.git
 Используйте код с осторожностью.
 2. Встановити потрібні бібліотеки:bash
 pip install -r requirements.txt
